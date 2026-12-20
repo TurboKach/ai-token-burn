@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-12-19T02:00:05Z",
+  "generatedAt": "2026-12-20T02:15:19Z",
   "tzOffsetMinutes": 480,
   "claude": {
     "tool": "claude",
     "overview": {
-      "sessions": 5254,
-      "messages": 1552632,
-      "totalTokens": 1809889273,
-      "activeDays": 228,
-      "peakHour": 17,
+      "sessions": 5258,
+      "messages": 1552844,
+      "totalTokens": 1809976541,
+      "activeDays": 229,
+      "peakHour": 9,
       "favoriteModel": "claude-opus-5-5",
       "firstSessionDate": "2026-04-25T08:17:59.359Z",
-      "lastSessionDate": "2026-12-19T01:54:16.243Z",
-      "currentStreak": 147,
-      "longestStreak": 147
+      "lastSessionDate": "2026-12-20T01:38:21.543Z",
+      "currentStreak": 148,
+      "longestStreak": 148
     },
     "models": [
       {
         "model": "claude-opus-5-5",
-        "in": 1620316,
-        "out": 700400155,
-        "cacheRead": 203091032289,
-        "cacheCreation": 3180496484,
-        "total": 702020471,
+        "in": 1620564,
+        "out": 700487175,
+        "cacheRead": 203111855758,
+        "cacheCreation": 3183479590,
+        "total": 702107739,
         "pct": 38.8
       },
       {
@@ -9148,14 +9148,14 @@
       },
       {
         "date": "2026-12-07",
-        "tokens": 8608435,
+        "tokens": 8610127,
         "byModel": {
-          "claude-opus-5-5": 6259665,
+          "claude-opus-5-5": 6261357,
           "claude-fable-5-2": 4849,
           "claude-sonnet-5-5": 2341629,
           "claude-haiku-5-5": 2292
         },
-        "messages": 11365,
+        "messages": 11374,
         "sessions": 34,
         "subTokens": 3274788,
         "subMessages": 6529,
@@ -9188,10 +9188,10 @@
             "cacheCreation": 55024
           },
           "claude-opus-5-5": {
-            "in": 15216,
-            "out": 6244449,
-            "cacheRead": 2019118017,
-            "cacheCreation": 37134881
+            "in": 15226,
+            "out": 6246131,
+            "cacheRead": 2020069376,
+            "cacheCreation": 37772429
           },
           "claude-sonnet-5-5": {
             "in": 5740,
@@ -9991,26 +9991,28 @@
       },
       {
         "date": "2026-12-19",
-        "tokens": 1384395,
+        "tokens": 1454400,
         "byModel": {
-          "claude-opus-5-5": 690989,
+          "claude-opus-5-5": 760994,
           "claude-sonnet-5-5": 693406
         },
-        "messages": 922,
-        "sessions": 4,
+        "messages": 1061,
+        "sessions": 6,
         "subTokens": 984256,
         "subMessages": 1890,
         "subSessions": 25,
         "hours": {
           "0": 1,
-          "9": 3
+          "9": 3,
+          "10": 1,
+          "20": 1
         },
         "models": {
           "claude-opus-5-5": {
-            "in": 1448,
-            "out": 689541,
-            "cacheRead": 176633642,
-            "cacheCreation": 4189205
+            "in": 1612,
+            "out": 759382,
+            "cacheRead": 192963707,
+            "cacheCreation": 5941053
           },
           "claude-sonnet-5-5": {
             "in": 1880,
@@ -10033,6 +10035,30 @@
             "cacheCreation": 3499121
           }
         }
+      },
+      {
+        "date": "2026-12-20",
+        "tokens": 15571,
+        "byModel": {
+          "claude-opus-5-5": 15571
+        },
+        "messages": 64,
+        "sessions": 2,
+        "subTokens": 0,
+        "subMessages": 0,
+        "subSessions": 0,
+        "hours": {
+          "9": 2
+        },
+        "models": {
+          "claude-opus-5-5": {
+            "in": 74,
+            "out": 15497,
+            "cacheRead": 3542045,
+            "cacheCreation": 593710
+          }
+        },
+        "subModels": {}
       }
     ],
     "hourCounts": {
@@ -10045,8 +10071,8 @@
       "6": 14,
       "7": 79,
       "8": 160,
-      "9": 324,
-      "10": 258,
+      "9": 326,
+      "10": 259,
       "11": 293,
       "12": 291,
       "13": 293,
@@ -10056,7 +10082,7 @@
       "17": 326,
       "18": 286,
       "19": 304,
-      "20": 306,
+      "20": 307,
       "21": 271,
       "22": 261,
       "23": 309
