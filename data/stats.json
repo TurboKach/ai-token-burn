@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-22T02:00:05Z",
+  "generatedAt": "2026-12-23T02:00:04Z",
   "tzOffsetMinutes": 480,
   "claude": {
     "tool": "claude",
     "overview": {
-      "sessions": 5291,
-      "messages": 1563438,
-      "totalTokens": 1823528700,
-      "activeDays": 231,
+      "sessions": 5321,
+      "messages": 1569462,
+      "totalTokens": 1838939149,
+      "activeDays": 232,
       "peakHour": 9,
       "favoriteModel": "claude-opus-5-5",
       "firstSessionDate": "2026-04-25T08:17:59.359Z",
-      "lastSessionDate": "2026-12-22T01:37:38.890Z",
-      "currentStreak": 150,
-      "longestStreak": 150
+      "lastSessionDate": "2026-12-23T01:37:45.456Z",
+      "currentStreak": 151,
+      "longestStreak": 151
     },
     "models": [
       {
         "model": "claude-opus-5-5",
-        "in": 1637382,
-        "out": 709609447,
-        "cacheRead": 205344284973,
-        "cacheCreation": 3222754766,
-        "total": 711246829,
-        "pct": 39.0
+        "in": 1638550,
+        "out": 710004868,
+        "cacheRead": 205496183725,
+        "cacheCreation": 3226140713,
+        "total": 711643418,
+        "pct": 38.7
       },
       {
         "model": "claude-opus-4-8",
@@ -32,7 +32,7 @@
         "cacheRead": 31274467126,
         "cacheCreation": 1479548872,
         "total": 378906760,
-        "pct": 20.8
+        "pct": 20.6
       },
       {
         "model": "claude-sonnet-5-5",
@@ -41,7 +41,7 @@
         "cacheRead": 45435780773,
         "cacheCreation": 2306266567,
         "total": 274026463,
-        "pct": 15.0
+        "pct": 14.9
       },
       {
         "model": "claude-sonnet-5",
@@ -59,7 +59,7 @@
         "cacheRead": 18993307931,
         "cacheCreation": 699732826,
         "total": 94406422,
-        "pct": 5.2
+        "pct": 5.1
       },
       {
         "model": "claude-opus-4-7",
@@ -86,7 +86,7 @@
         "cacheRead": 8533856543,
         "cacheCreation": 273529553,
         "total": 57622301,
-        "pct": 3.2
+        "pct": 3.1
       },
       {
         "model": "claude-fable-5-2",
@@ -98,12 +98,30 @@
         "pct": 1.3
       },
       {
+        "model": "claude-sonnet-5-6",
+        "in": 9786,
+        "out": 7958380,
+        "cacheRead": 823664229,
+        "cacheCreation": 40804893,
+        "total": 7968166,
+        "pct": 0.4
+      },
+      {
+        "model": "claude-opus-5-6",
+        "in": 7508,
+        "out": 6970638,
+        "cacheRead": 1162753653,
+        "cacheCreation": 45319491,
+        "total": 6978146,
+        "pct": 0.4
+      },
+      {
         "model": "claude-haiku-5-5",
-        "in": 3038,
-        "out": 1992859,
-        "cacheRead": 22467884,
-        "cacheCreation": 18909151,
-        "total": 1995897,
+        "in": 3104,
+        "out": 2063377,
+        "cacheRead": 22834413,
+        "cacheCreation": 19363018,
+        "total": 2066481,
         "pct": 0.1
       },
       {
@@ -123,15 +141,6 @@
         "cacheCreation": 18705583,
         "total": 1284031,
         "pct": 0.1
-      },
-      {
-        "model": "claude-opus-5-6",
-        "in": 22,
-        "out": 3014,
-        "cacheRead": 674970,
-        "cacheCreation": 252484,
-        "total": 3036,
-        "pct": 0.0
       }
     ],
     "daily": [
@@ -10047,13 +10056,13 @@
       },
       {
         "date": "2026-12-20",
-        "tokens": 3848848,
+        "tokens": 3858129,
         "byModel": {
-          "claude-opus-5-5": 2748600,
+          "claude-opus-5-5": 2757881,
           "claude-sonnet-5-5": 1060378,
           "claude-haiku-5-5": 39870
         },
-        "messages": 4024,
+        "messages": 4062,
         "sessions": 14,
         "subTokens": 1695126,
         "subMessages": 3594,
@@ -10077,10 +10086,10 @@
             "cacheCreation": 398266
           },
           "claude-opus-5-5": {
-            "in": 6006,
-            "out": 2742594,
-            "cacheRead": 801096087,
-            "cacheCreation": 13865168
+            "in": 6048,
+            "out": 2751833,
+            "cacheRead": 803637404,
+            "cacheCreation": 14143053
           },
           "claude-sonnet-5-5": {
             "in": 2908,
@@ -10166,81 +10175,167 @@
       },
       {
         "date": "2026-12-22",
-        "tokens": 191858,
+        "tokens": 8490250,
         "byModel": {
-          "claude-opus-5-5": 21872,
-          "claude-opus-5-6": 3036,
+          "claude-opus-5-6": 3667603,
+          "claude-haiku-5-5": 70584,
+          "claude-opus-5-5": 409180,
+          "claude-sonnet-5-6": 4175933,
           "claude-sonnet-5-5": 166950
         },
-        "messages": 92,
-        "sessions": 3,
-        "subTokens": 166950,
-        "subMessages": 415,
-        "subSessions": 11,
+        "messages": 4632,
+        "sessions": 27,
+        "subTokens": 5358745,
+        "subMessages": 5464,
+        "subSessions": 68,
         "hours": {
           "8": 1,
-          "9": 2
+          "9": 2,
+          "11": 3,
+          "12": 15,
+          "13": 1,
+          "14": 1,
+          "16": 1,
+          "17": 1,
+          "18": 1,
+          "19": 1
         },
         "models": {
+          "claude-haiku-5-5": {
+            "in": 66,
+            "out": 70518,
+            "cacheRead": 366529,
+            "cacheCreation": 453867
+          },
           "claude-opus-5-5": {
-            "in": 82,
-            "out": 21790,
-            "cacheRead": 4801466,
-            "cacheCreation": 811448
+            "in": 1208,
+            "out": 407972,
+            "cacheRead": 154158901,
+            "cacheCreation": 3919510
           },
           "claude-opus-5-6": {
-            "in": 22,
-            "out": 3014,
-            "cacheRead": 674970,
-            "cacheCreation": 252484
+            "in": 4594,
+            "out": 3663009,
+            "cacheRead": 760761021,
+            "cacheCreation": 25078544
           },
           "claude-sonnet-5-5": {
             "in": 492,
             "out": 166458,
             "cacheRead": 15978092,
             "cacheCreation": 1189723
+          },
+          "claude-sonnet-5-6": {
+            "in": 5338,
+            "out": 4170595,
+            "cacheRead": 491600553,
+            "cacheCreation": 20601833
           }
         },
         "subModels": {
+          "claude-haiku-5-5": {
+            "in": 66,
+            "out": 70518,
+            "cacheRead": 366529,
+            "cacheCreation": 453867
+          },
+          "claude-opus-5-6": {
+            "in": 670,
+            "out": 944608,
+            "cacheRead": 75505667,
+            "cacheCreation": 7404903
+          },
           "claude-sonnet-5-5": {
             "in": 492,
             "out": 166458,
             "cacheRead": 15978092,
             "cacheCreation": 1189723
+          },
+          "claude-sonnet-5-6": {
+            "in": 5338,
+            "out": 4170595,
+            "cacheRead": 491600553,
+            "cacheCreation": 20601833
+          }
+        }
+      },
+      {
+        "date": "2026-12-23",
+        "tokens": 7102776,
+        "byModel": {
+          "claude-opus-5-6": 3310543,
+          "claude-sonnet-5-6": 3792233
+        },
+        "messages": 1446,
+        "sessions": 6,
+        "subTokens": 6156008,
+        "subMessages": 4978,
+        "subSessions": 55,
+        "hours": {
+          "1": 2,
+          "8": 2,
+          "9": 2
+        },
+        "models": {
+          "claude-opus-5-6": {
+            "in": 2914,
+            "out": 3307629,
+            "cacheRead": 401992632,
+            "cacheCreation": 20240947
+          },
+          "claude-sonnet-5-6": {
+            "in": 4448,
+            "out": 3787785,
+            "cacheRead": 332063676,
+            "cacheCreation": 20203060
+          }
+        },
+        "subModels": {
+          "claude-opus-5-6": {
+            "in": 1474,
+            "out": 2362301,
+            "cacheRead": 182126098,
+            "cacheCreation": 13100369
+          },
+          "claude-sonnet-5-6": {
+            "in": 4448,
+            "out": 3787785,
+            "cacheRead": 332063676,
+            "cacheCreation": 20203060
           }
         }
       }
     ],
     "hourCounts": {
       "0": 134,
-      "1": 66,
+      "1": 68,
       "2": 37,
       "3": 26,
       "4": 16,
       "5": 16,
       "6": 14,
       "7": 80,
-      "8": 161,
-      "9": 331,
+      "8": 163,
+      "9": 333,
       "10": 260,
-      "11": 295,
-      "12": 292,
-      "13": 295,
-      "14": 327,
+      "11": 298,
+      "12": 307,
+      "13": 296,
+      "14": 328,
       "15": 321,
-      "16": 326,
-      "17": 326,
-      "18": 288,
-      "19": 309,
+      "16": 327,
+      "17": 327,
+      "18": 289,
+      "19": 310,
       "20": 307,
       "21": 271,
       "22": 263,
       "23": 309
     },
     "subagents": {
-      "sessions": 26511,
-      "messages": 1991462,
-      "totalTokens": 638215032,
+      "sessions": 26623,
+      "messages": 2001489,
+      "totalTokens": 649562835,
       "models": [
         {
           "model": "claude-sonnet-5-5",
@@ -10249,7 +10344,7 @@
           "cacheRead": 45429740375,
           "cacheCreation": 2304320117,
           "total": 273844621,
-          "pct": 42.9
+          "pct": 42.2
         },
         {
           "model": "claude-opus-5-5",
@@ -10258,7 +10353,7 @@
           "cacheRead": 29404660672,
           "cacheCreation": 764431242,
           "total": 120644750,
-          "pct": 18.9
+          "pct": 18.6
         },
         {
           "model": "claude-sonnet-5",
@@ -10267,7 +10362,7 @@
           "cacheRead": 40125413995,
           "cacheCreation": 1235457064,
           "total": 105408560,
-          "pct": 16.5
+          "pct": 16.2
         },
         {
           "model": "claude-opus-4-8",
@@ -10276,7 +10371,7 @@
           "cacheRead": 5851140779,
           "cacheCreation": 579530932,
           "total": 79874254,
-          "pct": 12.5
+          "pct": 12.3
         },
         {
           "model": "claude-opus-5",
@@ -10285,7 +10380,7 @@
           "cacheRead": 7778271428,
           "cacheCreation": 446544437,
           "total": 33752987,
-          "pct": 5.3
+          "pct": 5.2
         },
         {
           "model": "claude-fable-5",
@@ -10294,7 +10389,16 @@
           "cacheRead": 1389528477,
           "cacheCreation": 109416224,
           "total": 11212273,
-          "pct": 1.8
+          "pct": 1.7
+        },
+        {
+          "model": "claude-sonnet-5-6",
+          "in": 9786,
+          "out": 7958380,
+          "cacheRead": 823664229,
+          "cacheCreation": 40804893,
+          "total": 7968166,
+          "pct": 1.2
         },
         {
           "model": "claude-opus-4-7",
@@ -10313,6 +10417,15 @@
           "cacheCreation": 85000927,
           "total": 3845847,
           "pct": 0.6
+        },
+        {
+          "model": "claude-opus-5-6",
+          "in": 2144,
+          "out": 3306909,
+          "cacheRead": 257631765,
+          "cacheCreation": 20505272,
+          "total": 3309053,
+          "pct": 0.5
         },
         {
           "model": "claude-haiku-4-5-20251001",
@@ -10334,11 +10447,11 @@
         },
         {
           "model": "claude-haiku-5-5",
-          "in": 2024,
-          "out": 1405253,
-          "cacheRead": 11337618,
-          "cacheCreation": 16380817,
-          "total": 1407277,
+          "in": 2090,
+          "out": 1475771,
+          "cacheRead": 11704147,
+          "cacheCreation": 16834684,
+          "total": 1477861,
           "pct": 0.2
         },
         {
